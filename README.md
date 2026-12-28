@@ -39,6 +39,6 @@ Original tooling retains the repository's existing license. The schema mirror is
 
 ## Real-world integration fixture
 
-The Node test suite includes a snapshot of `marbou92/MHRepo/index.pb` to verify decoding against an actual published Mihon protobuf index, in addition to generated unit fixtures. The snapshot is stored under `packages/node/test/fixtures/`; its provenance and upstream Apache-2.0 license notice are included alongside it. The test is offline and deterministic; refresh the fixture deliberately when testing future schema changes.
+The Node test suite includes a snapshot of `marbou92/MHRepo/index.pb` to verify decoding against an actual published Mihon protobuf index. The snapshot is under `packages/node/test/fixtures/`; its provenance and upstream Apache-2.0 license notice are included alongside it. This test is offline and deterministic.
 
 Upstream fixture source: https://github.com/marbou92/MHRepo/blob/main/index.pb
