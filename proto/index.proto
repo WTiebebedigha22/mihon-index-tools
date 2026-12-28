@@ -1,5 +1,0 @@
-syntax = "proto3";
-package mihon.index.placeholder.v1;
-// PLACEHOLDER ONLY. Field numbers are not verified against Mihon's production schema.
-message ExtensionIndexPlaceholder { string name = 1; repeated ExtensionPackagePlaceholder extension_list = 2; }
-message ExtensionPackagePlaceholder { string name = 1; string package_name = 2; int64 version_code = 3; string version_name = 4; }
