@@ -1,0 +1,1 @@
+Fixture: `mhrepo-index.pb` is a snapshot of `marbou92/MHRepo/index.pb` fetched from the upstream `main` branch for integration testing. The fixture is distributed under the Apache License, Version 2.0; see `MHRepo-LICENSE`. Upstream: https://github.com/marbou92/MHRepo/blob/main/index.pb

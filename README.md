@@ -35,3 +35,10 @@ Pass decompressed Mihon store bytes to `ProtoIndexMapper.decodeSnapshots`; use `
 ## License
 
 Original tooling retains the repository's existing license. The schema mirror is attributed to Mihon's upstream model; consult the upstream project for applicable license notices.
+
+
+## Real-world integration fixture
+
+The Node test suite includes a snapshot of `marbou92/MHRepo/index.pb` to verify decoding against an actual published Mihon protobuf index, in addition to generated unit fixtures. The snapshot is stored under `packages/node/test/fixtures/`; its provenance and upstream Apache-2.0 license notice are included alongside it. The test is offline and deterministic; refresh the fixture deliberately when testing future schema changes.
+
+Upstream fixture source: https://github.com/marbou92/MHRepo/blob/main/index.pb
