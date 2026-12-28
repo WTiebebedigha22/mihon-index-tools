@@ -1,1 +1,0 @@
-{"name":"mihon-index-tools-workspace","private":true,"version":"0.1.0","workspaces":["packages/node"],"scripts":{"build":"npm run build -w packages/node","test":"npm test -w packages/node"}}

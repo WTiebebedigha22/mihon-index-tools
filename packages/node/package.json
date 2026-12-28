@@ -1,1 +1,0 @@
-{"name":"mihon-index-cli","version":"0.1.0","type":"module","description":"Inspect, validate and diff Mihon/Tachiyomi extension-store indexes","bin":{"mihon-index":"dist/cli.js"},"scripts":{"build":"node scripts/build.mjs","test":"npm run build && node --test test/*.test.mjs"}}
